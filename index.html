@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Things Fall Apart - Chapter 6 Study Questions</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f7f4;
+            color: #333;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #8b4513, #d2691e);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.2em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header h2 {
+            margin: 10px 0 0 0;
+            font-size: 1.3em;
+            opacity: 0.9;
+        }
+
+        .category {
+            margin-bottom: 35px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .category-header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 20px;
+            font-size: 1.4em;
+            font-weight: bold;
+        }
+
+        .question-item {
+            border-bottom: 1px solid #eee;
+        }
+
+        .question-item:last-child {
+            border-bottom: none;
+        }
+
+        .question {
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+
+        .question:hover {
+            background-color: #f8f9fa;
+            border-left-color: #3498db;
+        }
+
+        .question.active {
+            background-color: #e8f4f8;
+            border-left-color: #2980b9;
+        }
+
+        .question-number {
+            font-weight: bold;
+            color: #2980b9;
+            margin-right: 10px;
+        }
+
+        .question-text {
+            font-size: 1.1em;
+            color: #2c3e50;
+        }
+
+        .answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            background-color: #f8f9fa;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .answer.show {
+            max-height: 600px;
+            padding: 20px;
+        }
+
+        .answer-content {
+            font-style: italic;
+            color: #495057;
+            line-height: 1.7;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #28a745;
+        }
+
+        .click-hint {
+            text-align: center;
+            color: #6c757d;
+            font-size: 0.9em;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .category-header {
+                font-size: 1.2em;
+                padding: 15px;
+            }
+            
+            .question {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Things Fall Apart</h1>
+        <h2>Chapter 6 Study Questions</h2>
+    </div>
+
+    <div class="click-hint">
+        📚 Click on any question to reveal the answer
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            📖 Reading Comprehension & Cultural Analysis
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What is significant about the number of drums used at the wrestling?</span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    "There were seven drums and they were arranged according to their sizes in a long wooden basket." This number is significant because it relates to the "perfect number" that Achebe has referenced throughout the novel. The number relates to religion and, in this instance, the wrestling matches and the role they play in the Umuofian culture is as important as religion.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Who is Chielo?</span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Chielo is the woman to whom Ekwefi is speaking. She has two lives—one life is when she is a widow with two children. In her second life, Chielo is the priestess of Agbala.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            🧠 Character Analysis
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">What do Okonkwo's springing to his feet and then sitting immediately imply?</span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    Okonkwo springs to his feet to show his enthusiasm for how quickly the wrestler bested his opponent. He quickly sits down again because he feels that it is womanly to show emotion, even enthusiasm for an athletic victory.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="category">
+        <div class="category-header">
+            ✨ Literary Analysis
+        </div>
+        
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Explain the literary device Achebe uses in the following line: "The air, which had been stretched taut with excitement, relaxed again."</span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The line is a metaphor in which the air of expectation and anticipation—exacerbated by the drumming—has been relaxed by the drummers' taking a break. The ambience itself is compared to a drum, a skin stretched taut over its frame.
+                </div>
+            </div>
+        </div>
+
+        <div class="question-item">
+            <div class="question" onclick="toggleAnswer(this)">
+                <span class="question-text">Discuss the type of language that Achebe uses to describe the fight and how this might add to the importance of this scene.</span>
+            </div>
+            <div class="answer">
+                <div class="answer-content">
+                    The language that Achebe uses is vividly descriptive. The sentences tend to be longer than in other parts of the novel. Achebe juxtaposes short and long sentences in order to mimic the give and take of the wrestling match. He includes several literary techniques in the form of similes and metaphors. He also includes a song that the women sing after the match. The language helps Achebe illustrate the richness of Ibo language and culture, which European writers failed to recognize.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleAnswer(questionElement) {
+            const answer = questionElement.nextElementSibling;
+            const isCurrentlyOpen = answer.classList.contains('show');
+            
+            // Simply toggle the clicked answer without closing others
+            if (isCurrentlyOpen) {
+                answer.classList.remove('show');
+                questionElement.classList.remove('active');
+            } else {
+                answer.classList.add('show');
+                questionElement.classList.add('active');
+            }
+        }
+
+        // Add smooth scrolling effect
+        document.querySelectorAll('.question').forEach(question => {
+            question.addEventListener('click', function() {
+                setTimeout(() => {
+                    this.scrollIntoView({ 
+                        behavior: 'smooth', 
+                        block: 'nearest' 
+                    });
+                }, 200);
+            });
+        });
+    </script>
+</body>
+</html>
